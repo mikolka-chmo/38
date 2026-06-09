@@ -1,0 +1,49 @@
+.container{
+    display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.product-card {
+    
+ background-color: brown;
+    border: 2px solid red;
+    
+}
+
+.product-card:first-child
+{
+    grid-column: span 2;
+}
+
+.product-card:first-child::before {
+    content: "Хіт продажів";
+    color: rgb(180, 168, 0);
+}
+.product-card:hover{
+    box-shadow: 0 10px 20px -5px rgb(0, 0, 0);
+    transform: translateY(-6px); 
+transition: 300ms;
+.product-actions{
+    opacity: 1;
+    transition: opacity 250ms ease-out 100ms;
+}
+}
+.product-img{
+    position: relative;
+}
+.product-actions
+{
+    background-color: rgba(0, 0, 0, 0.651);
+    opacity: 0;
+    position: absolute;
+    top: 50%; 
+    left: 6%;
+
+}
+.product-actions:hover{
+     transform: translateY(2px); 
+}
+.product-actions:active{
+    transform: scale(0.98);
+}
